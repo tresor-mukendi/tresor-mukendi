@@ -1,16 +1,19 @@
-## Hi there 👋
+Bonjour, je suis Trésor Mukendi 👋
+🌐 Administrateur Réseau Junior
 
-<!--
-**tresor-mukendi/tresor-mukendi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Certifié Cisco CCST | Parcours CCNA & CCNP NetAcad
 
-Here are some ideas to get you started:
+🔒 Passionné par les réseaux IP, le routage, la commutation et les VPN
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Compétences
+Cisco IOS & IOS-XR
+OSPF, EIGRP, BGP
+VLAN, STP, ACL, NAT
+IPv4 / IPv6
+GNS3, EVE-NG, PNETLab
+En cours d'apprentissage
+MPLS
+FlexVPN
+Segment Routing
+Me contacter
+LinkedIn : https://www.linkedin.com/in/tresor-mukendi-611b89302
